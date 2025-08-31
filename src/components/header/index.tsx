@@ -5,7 +5,7 @@ const Header = () => {
   return (
     <header className="bg-white shadow-md">
       <nav className="container mx-auto flex items-center justify-between px-6 py-4">
-        <h1 className="text-2xl font-bold text-blue-600">MyApp</h1>
+        <h1 className="text-2xl font-bold text-blue-600">loggooo</h1>
 
         <div className="flex gap-6 text-gray-700 font-medium">
           <Link
